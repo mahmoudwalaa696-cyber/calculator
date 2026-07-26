@@ -7,7 +7,7 @@ calculator.addEventListener("click", (e) => {
         let value = e.target.textContent.trim();
 
         switch (value) {
-            case "C":
+            case "AC":
                 clearCalac();
                 break;
 
